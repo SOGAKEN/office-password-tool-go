@@ -1,0 +1,44 @@
+# Binaries
+*.exe
+*.dll
+*.so
+*.dylib
+office-password-tool
+
+# Go build cache
+/bin/
+/pkg/
+
+# Test binary
+*.test
+
+# Output of the go coverage tool
+*.out
+
+# Dependency directories
+vendor/
+
+# Build output
+/dist/
+/build/
+/output/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Reports
+report_*.csv
+report_*.json
+
+# Distribution packages
+*.zip
+*.tar.gz
+OfficePasswordTool-Go/

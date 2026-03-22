@@ -1,0 +1,24 @@
+# Office Password Protection Tool 設定ファイル
+
+# 対象フォルダ（実行ファイルからの相対パス）
+target: "./Target"
+
+# 設定するパスワード
+password: "DefaultPassword123"
+
+# サブフォルダを含めて処理するか
+recursive: true
+
+# 並列処理のワーカー数
+workers: 5
+
+# レポート出力設定
+report_csv: true
+report_json: true
+
+# ロックされたファイルをスキップするか
+skip_locked: true
+
+# リトライ設定
+retry_count: 1
+retry_delay: "1.5s"
